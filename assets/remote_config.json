@@ -1,0 +1,21 @@
+{
+  "weights": {
+    "open_now": 0.35,
+    "distance": 0.25,
+    "rating": 0.2,
+    "recency": 0.1,
+    "friend_likes": 0.05,
+    "explore": 0.05
+  },
+  "preloadRadiusMeters": 2000,
+  "flags": {
+    "events_enabled": true,
+    "polls_enabled": true,
+    "premium_enabled": true,
+    "sponsor_enabled": true
+  },
+  "sponsor": {
+    "frequency_cards": 8,
+    "max_per_day": 2
+  }
+}
